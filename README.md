@@ -163,11 +163,11 @@ An AI-powered web application that predicts students' final academic grades usin
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pahadedchaitanya&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&hide_border=true&bg_color=0B1220&title_color=58A6FF&text_color=C9D1D9" height="170" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pahadedchaitanya&theme=github_dark" width="100%" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=pahadedchaitanya&theme=dark&hide_border=true&background=0B1220&ring=087EFF&fire=00D5FF&currStreakLabel=58A6FF&sideLabels=8AB4F8&dates=8B949E" width="100%" />
+<img src="https://streak-stats.demolab.com?user=pahadedchaitanya&theme=dark&hide_border=true&background=0B1220&ring=087EFF&fire=00D5FF&currStreakLabel=58A6FF&sideLabels=8AB4F8&dates=8B949E&hide_total_contributions=true&timezone=Asia/Kolkata" width="100%" />
 
 </div>
 
